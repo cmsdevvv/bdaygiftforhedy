@@ -1,0 +1,122 @@
+@font-face {
+    font-family: "Indie Flower";
+    src: url("GochiHand-Regular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+  }
+
+body {
+    background: linear-gradient(135deg, #c7a4ff, #f0e1ff);
+    font-family: "Indie Flower", sans-serif;
+    color: #4a266a;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.8);
+    border: none;
+    border-radius: 1.5rem;
+    box-shadow: 0 0 20px rgba(170, 100, 255, 0.3);
+    backdrop-filter: blur(10px);
+    max-width: 600px;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0px); }
+}
+
+.card-header {
+    background: transparent;
+    text-align: center;
+}
+
+.card-title {
+    color: #7a3cff;
+    font-size: 2rem;
+    font-weight: 700;
+    text-shadow: 0 0 8px rgba(122, 60, 255, 0.2);
+}
+
+.card-body {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    padding: 1.5rem;
+}
+
+p {
+    background: rgba(255, 255, 255, 0.5);
+    padding: 1rem;
+    border-radius: 1rem;
+    box-shadow: inset 0 0 10px rgba(170, 100, 255, 0.1);
+}
+
+.card-footer {
+    text-align: right;
+    background: transparent;
+    font-weight: 600;
+    color: #6d28d9;
+}
+
+.btn-purple {
+    background-color: #a855f7;
+    color: white;
+    border: none;
+    border-radius: 2rem;
+    padding: 0.5rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-purple:hover {
+    background-color: #9333ea;
+    transform: scale(1.05);
+}
+
+.modal-content {
+    border-radius: 1rem;
+}
+
+.modal-body {
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+.image-grid {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-grid img {
+    width: 180px;
+    height: 100%;
+    border-radius: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.image-grid img:hover {
+    transform: scale(1.05);
+}
+
+
+@keyframes floatHearts {
+    0% { transform: translateY(0) translateX(-50%) scale(1); opacity: 1; }
+    50% { transform: translateY(-10px) translateX(-50%) scale(1.1); opacity: 0.9; }
+    100% { transform: translateY(0) translateX(-50%) scale(1); opacity: 1; }
+}
+
+@media (max-width: 768px) {
+    .card {
+        max-width: 350px;
+    }
+
+    .card-title {
+        font-size: 1.5rem;
+    }
+
+    .card-body {
+        font-size: 1rem;
+    }
+}
